@@ -1,0 +1,63 @@
+
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:gravity="center_vertical"
+    android:padding="12dp"
+    android:layout_margin="6dp"
+    android:background="#FFFFFF">
+
+    <ImageView
+        android:id="@+id/imgSpecialite"
+        android:layout_width="55dp"
+        android:layout_height="55dp"
+        android:padding="10dp"
+        android:src="@android:drawable/ic_menu_info_details"
+        android:contentDescription="Spécialité" />
+
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:orientation="vertical"
+        android:layout_marginStart="12dp">
+
+        <TextView
+            android:id="@+id/tvNom"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Nom de l'expert"
+            android:textStyle="bold"
+            android:textSize="16sp"
+            android:textColor="#202124" />
+
+        <TextView
+            android:id="@+id/tvSpecialite"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Spécialité"
+            android:textSize="14sp"
+            android:textColor="#666666"
+            android:layout_marginTop="3dp" />
+
+        <TextView
+            android:id="@+id/tvTarif"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="45 DT/h"
+            android:textStyle="bold"
+            android:textSize="14sp"
+            android:textColor="#2563EB"
+            android:layout_marginTop="4dp" />
+
+    </LinearLayout>
+
+    <View
+        android:id="@+id/statusDot"
+        android:layout_width="12dp"
+        android:layout_height="12dp"
+        android:background="#22C55E" />
+
+</LinearLayout>
