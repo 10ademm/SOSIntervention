@@ -55,4 +55,10 @@ public class Expert {
     public boolean isEstDisponible() { return estDisponible; }
 
     public int getIconeResId() { return iconeResId; }
+
+    // 12 - toString: bech el liste tdhahher el esm w el ikhtisas bark fi blasset el code el ghrib
+    @Override
+    public String toString() {
+        return nom + " - " + specialite;
+    }
 }
