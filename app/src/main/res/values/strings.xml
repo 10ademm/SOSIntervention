@@ -1,3 +1,5 @@
 <resources>
     <string name="app_name">SOSIntervention</string>
+    <!-- 1 - el nass mta3 el checkbox mta3 el filtre -->
+    <string name="filtre_disponibles">Afficher uniquement les disponibles</string>
 </resources>
