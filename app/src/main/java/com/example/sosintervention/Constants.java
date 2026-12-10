@@ -1,7 +1,7 @@
 package com.example.sosintervention;
 
 // 1 - el classe hedhi fiha el cles (les clés) elli nesta3mlouhom bech nab3thou el ma3lomet men ecran l ecran
-// 2 - mohem: "AS_" bech nbadlouha bel 7rouf el loula mta3na (kbar) fi el a5er, mouch tawa
+// 2 - kol el cles yebdaw bel prefixe "AS_" (el 7rouf el loula mta3na) kima talab el ostedh
 public class Constants {
 
     // 3 - cles mta3 ma3lomet el expert
