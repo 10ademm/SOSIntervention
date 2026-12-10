@@ -50,18 +50,18 @@ public class MainActivity extends AppCompatActivity {
             if (e == null) return;
 
             Intent intent = new Intent(MainActivity.this, DetailActivity.class);
-            intent.putExtra(Constants.XX_EXPERT_NOM, e.getNom());
-            intent.putExtra(Constants.XX_EXPERT_SPECIALITE, e.getSpecialite());
-            intent.putExtra(Constants.XX_EXPERT_TARIF, e.getTarifHoraire());
-            intent.putExtra(Constants.XX_EXPERT_TELEPHONE, e.getTelephone());
-            intent.putExtra(Constants.XX_EXPERT_EMAIL, e.getEmail());
-            intent.putExtra(Constants.XX_EXPERT_LATITUDE, e.getLatitude());
-            intent.putExtra(Constants.XX_EXPERT_LONGITUDE, e.getLongitude());
-            intent.putExtra(Constants.XX_EXPERT_DISPONIBLE, e.isEstDisponible());
-            intent.putExtra(Constants.XX_EXPERT_ICONE, e.getIconeResId());
+            intent.putExtra(Constants.AS_EXPERT_NOM, e.getNom());
+            intent.putExtra(Constants.AS_EXPERT_SPECIALITE, e.getSpecialite());
+            intent.putExtra(Constants.AS_EXPERT_TARIF, e.getTarifHoraire());
+            intent.putExtra(Constants.AS_EXPERT_TELEPHONE, e.getTelephone());
+            intent.putExtra(Constants.AS_EXPERT_EMAIL, e.getEmail());
+            intent.putExtra(Constants.AS_EXPERT_LATITUDE, e.getLatitude());
+            intent.putExtra(Constants.AS_EXPERT_LONGITUDE, e.getLongitude());
+            intent.putExtra(Constants.AS_EXPERT_DISPONIBLE, e.isEstDisponible());
+            intent.putExtra(Constants.AS_EXPERT_ICONE, e.getIconeResId());
             // 11 - el tartib yebda men 1 w el total houwa 3adad el 3anasser elli dhahrin tawa
-            intent.putExtra(Constants.XX_EXPERT_POSITION, position + 1);
-            intent.putExtra(Constants.XX_EXPERT_TOTAL, adapter.getCount());
+            intent.putExtra(Constants.AS_EXPERT_POSITION, position + 1);
+            intent.putExtra(Constants.AS_EXPERT_TOTAL, adapter.getCount());
             startActivity(intent);
         });
     }
